@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Event Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>College Event Registration</h1>
+<p>Fill the form to register for the workshop.</p>
+<form id="regForm" novalidate>
+  <div>
+    <label for="name">Full Name *</label>
+    <input type="text" id="name" required aria-describedby="nameError">
+    <p class="error" id="nameError" aria-live="polite"></p>
+  </div>
+  <div>
+    <label for="email">Email *</label>
+    <input type="email" id="email" required aria-describedby="emailError">
+    <p class="error" id="emailError" aria-live="polite"></p>
+  </div>
+  <div>
+    <label for="phone">Phone *</label>
+    <input type="tel" id="phone" required aria-describedby="phoneError" placeholder="10-digit number">
+    <p class="error" id="phoneError" aria-live="polite"></p>
+  </div>
+  <div>
+    <label for="year">Year of Study *</label>
+    <select id="year" required aria-describedby="yearError">
+      <option value="">Select Year</option>
+      <option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option>
+    </select>
+    <p class="error" id="yearError" aria-live="polite"></p>
+  </div>
+  <fieldset>
+    <legend>Workshop Choice *</legend>
+    <label><input type="radio" name="workshop" value="Web Development"> Web Development</label>
+    <label><input type="radio" name="workshop" value="Data Science"> Data Science</label>
+    <label><input type="radio" name="workshop" value="AI & ML"> AI & ML</label>
+    <p class="error" id="workshopError" aria-live="polite"></p>
+  </fieldset>
+  <div>
+    <label><input type="checkbox" id="terms" required> I agree to the terms *</label>
+    <p class="error" id="termsError" aria-live="polite"></p>
+  </div>
+  <button type="submit">Register</button>
+</form>
+<div id="summary" class="success-box" hidden>
+  <h2>✅ Registration Successful!</h2>
+  <p id="summaryText"></p>
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
